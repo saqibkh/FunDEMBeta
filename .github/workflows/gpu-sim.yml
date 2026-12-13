@@ -9,6 +9,8 @@ name: GPU Simulator
 
 on:
   workflow_dispatch:
+  push:
+    branches: [tmp-trigger]
   pull_request:
     paths:
       - "src/**"
